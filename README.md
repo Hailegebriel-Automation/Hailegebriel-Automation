@@ -64,3 +64,13 @@ I'm interested in practical AI automation opportunities, internships, and client
 ---
 
 *I aim to describe each project accurately: client work, portfolio prototypes, assumptions, and measured outcomes are distinguished rather than presented as the same thing.*
+
+## Current learning focus
+
+I am continuing to strengthen my software development foundations alongside my automation work:
+
+- **Python:** Beginner-level practice with functions, dictionaries, validation, and unit testing. See my [Python Lead Intake Validator](https://github.com/Hailegebriel-Automation/Automation-portfolio).
+- **JavaScript / TypeScript:** Currently developing foundational knowledge; not yet presenting these as production-level skills.
+- **React / Next.js:** Learning goals; I have not yet demonstrated project experience with these frameworks.
+
+I prefer to describe my current level accurately and show progress through small, tested projects.
