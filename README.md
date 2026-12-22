@@ -65,12 +65,12 @@ I'm interested in practical AI automation opportunities, internships, and client
 
 *I aim to describe each project accurately: client work, portfolio prototypes, assumptions, and measured outcomes are distinguished rather than presented as the same thing.*
 
-## Current learning focus
+## Software development projects
 
-I am continuing to strengthen my software development foundations alongside my automation work:
+I am expanding my software development work alongside business automation. These projects demonstrate practical use of Python, JavaScript, React, and Next.js:
 
-- **Python:** Beginner-level practice with functions, dictionaries, validation, and unit testing. See my [Python Lead Intake Validator](https://github.com/Hailegebriel-Automation/Automation-portfolio).
-- **JavaScript / TypeScript:** Currently developing foundational knowledge; not yet presenting these as production-level skills.
-- **React / Next.js:** Learning goals; I have not yet demonstrated project experience with these frameworks.
+- **Python — Lead Data Quality Tool:** CSV normalization, validation, duplicate detection, and clean/rejected output files. [View project](https://github.com/Hailegebriel-Automation/Automation-portfolio/tree/main/python-lead-data-quality)
+- **JavaScript — API Status Checker:** HTTP endpoint checks, response-time measurement, timeout handling, and JSON reporting with Node.js. [View project](https://github.com/Hailegebriel-Automation/Automation-portfolio/tree/main/javascript-api-status-checker)
+- **React / Next.js — Lead Desk:** Responsive lead dashboard with search, status filtering, lead creation, and browser-side persistence. [View project](https://github.com/Hailegebriel-Automation/Automation-portfolio/tree/main/nextjs-lead-desk)
 
-I prefer to describe my current level accurately and show progress through small, tested projects.
+Each project includes setup instructions and documented scope. The Next.js dashboard currently uses browser storage rather than a hosted backend.
